@@ -39,7 +39,14 @@ dat<-tbl(sf_conn,sql("select * from ALS_DM_MED_SNAPSHOT_PREVALENCE_T2DM_PAT_TABL
 saveRDS(dat,file="./data/t2dmals_med_annual.rda")
 
 
-
+# dat<-tbl(
+#   sf_conn,
+#   sql("select patid, 'ALS' as PHETYPE, year(INDEX_DATE) as START_YEAR, year(CENSOR_DATE) as END_YEAR from ALS_CASE_TABLE1
+#         union 
+#        select patid, 'T2DM' as PHETYPE, year(DM1DX_DATE) as START_YEAR, year(CENSOR_DATE) as END_YEAR from DM_CASE_TABLE1
+#       ")) %>% collect() %>% unique
+# 
+# saveRDS(dat,file="./data/t2dmals_zip.rda")
 
 #==== Collect summaries ====
 dat<-tbl(sf_conn,sql("select * from ALS_DM_ANNUAL_RATES_ALL")) %>% collect()

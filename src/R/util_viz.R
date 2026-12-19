@@ -8,14 +8,21 @@ pacman::p_load(
 )
 
 PUB_PALETTE <- c(
-  "#0072B2",  # blue
-  "#D55E00",  # vermillion
-  "#009E73",  # bluish green
-  "#CC79A7",  # reddish purple
-  "#E69F00",  # orange
-  "#56B4E9",  # sky blue
-  "#F0E442",  # yellow
-  "#000000"   # black
+  "#1F77B4",  # Blue
+  "#FF7F0E",  # Orange
+  "#2CA02C",  # Green
+  "#D62728",  # Red
+  "#9467BD",  # Purple
+  "#8C564B",  # Brown
+  "#E377C2",  # Pink
+  "#7F7F7F",  # Gray
+  "#BCBD22",  # Olive
+  "#17BECF",  # Cyan
+  "#393B79",  # Navy
+  "#E7BA52",  # Gold
+  "#00876C",  # Teal
+  "#A55194",  # Plum
+  "#6BAED6"   # Light blue
 )
 
 ESTIMATE_LINETYPES <- c(
